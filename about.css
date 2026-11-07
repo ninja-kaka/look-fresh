@@ -1,0 +1,230 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  font-family: poppins, Arial, sans-serif;
+  background: #77b0c7ee;
+  color: #141414;
+}
+navbar {
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+}
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+}
+.logo span {
+  color: var(--secondary);
+}
+.nav-links a {
+  text-decoration: none;
+  color: #5dd0ec;
+  transition: 0.3s;
+}
+.nav-links a:hover,
+.nav-links a.active {
+  color: var(--secondary);
+}
+.nav-btn,
+.main-btn {
+  display: inline-block;
+  background: var(--primary);
+  color: white;
+  padding: 13px 25px;
+  border-radius: 5px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+.about-hero {
+  max-width: 1200px;
+  margin: auto;
+  padding: 80px 5%;
+  display: flex;
+  align-items: center;
+  gap: 60px;
+}
+.about-text,
+.about-image {
+  flex: 1;
+}
+.tagline {
+  color: var(--secondary);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin-bottom: 20px;
+}
+.about-text h1 {
+  color: var(--primary);
+  font-size: clamp(35px, 5vw, 55px);
+  line-height: 1.2;
+  margin-bottom: 25px;
+}
+.about-text > p:not(.tagline) {
+  color: #666;
+  line-height: 1.8;
+  margin-bottom: 30px;
+}
+.story {
+  background: white;
+  padding: 80px 5%;
+}
+.section-heading {
+  text-align: center;
+  margin-bottom: 35px;
+}
+.section-heading h2 {
+  font-size: 35px;
+  color: var(--primary);
+}
+
+.story-content {
+  max-width: 850px;
+  margin: auto;
+}
+.story-content p {
+  color: #666;
+  line-height: 1.9;
+  margin-bottom: 20px;
+}
+.mission {
+  max-width: 1200px;
+  margin: auto;
+  padding: 80px 5%;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+}
+.mission-card {
+  background: white;
+  padding: 40px;
+  border-radius: 12px;
+  border-bottom: 4px solid var(--secondary);
+}
+.mission-card h2 {
+  color: var(--primary);
+  margin-bottom: 20px;
+}
+
+.mission-card p {
+  color: #666;
+  line-height: 1.8;
+}
+.why-us {
+  background: white;
+  padding: 80px 5%;
+}
+
+.why-container {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+.why-card {
+  background: var(--light);
+  padding: 30px;
+  border-radius: 10px;
+  text-align: center;
+}
+.why-card h3 {
+  color: var(--primary);
+  margin-bottom: 15px;
+}
+.why-card p {
+  color: #666;
+  line-height: 1.7;
+}
+.about-cta {
+  padding: 80px 5%;
+  text-align: center;
+}
+.about-cta h2 {
+  color: var(--primary);
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+.about-cta p {
+  color: #666;
+  margin-bottom: 30px;
+  line-height: 1.8;
+}
+footer {
+  background: var(--primary);
+  color: white;
+  padding: 40px 5%;
+  text-align: center;
+}
+footer .logo {
+  color: white;
+}
+footer p {
+  margin-top: 15px;
+}
+.footer-links {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 20px;
+}
+.footer-links a {
+  color: white;
+  text-decoration: none;
+}
+.footer-links a:hover {
+  color: var(--secondary);
+}
+.copyright {
+  font-size: 13px;
+  opacity: 0.7;
+}
+@media (max-width: 768px) {
+  .navbar {
+    flex-wrap: wrap;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  .nav-btn {
+    display: none;
+  }
+
+  .about-hero {
+    flex-direction: column;
+    padding-top: 50px;
+  }
+
+  .about-image img {
+    height: 350px;
+  }
+
+  .mission,
+  .why-container {
+    grid-template-columns: 1fr;
+  }
+
+  .about-text h1 {
+    font-size: 38px;
+  }
+}
