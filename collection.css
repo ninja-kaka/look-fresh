@@ -24,6 +24,12 @@ nav {
   color: #910528f5;
   font-size: 20px;
 }
+log {
+  font-size: 25px;
+  font-weight: 800;
+  color: var(--primary);
+  text-decoration: none;
+}
 p {
   font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
   color: bisque;
