@@ -11,6 +11,13 @@ body {
   background: #77b0c7ee;
   color: #141414;
 }
+header {
+  background: white;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 10px #00000010;
+}
 navbar {
   max-width: 1200px;
   margin: auto;

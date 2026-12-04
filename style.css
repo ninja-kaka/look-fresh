@@ -4,14 +4,12 @@
   box-sizing: border-box;
 }
 body {
-  background-image: url("/images/image.png");
+  background-image: url("./images/background.jpg");
+  background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
-  background-size: cover;
-  width: 100vw;
-  height: 100vh;
+  min-height: 100vh;
   display: flex;
-  align-items: center;
   justify-content: center;
 }
 .container {
@@ -54,10 +52,6 @@ button {
 .two {
   background-color: #644306;
 }
-
-.btns {
-  /* border: 1px solid; */
-}
 .last {
   /* border: #000 solid; */
   width: 50%;
@@ -75,5 +69,3 @@ i {
   justify-content: center;
   cursor: pointer;
 }
-
-/* Error from here */
